@@ -8,7 +8,7 @@ test.describe('Basic Route View Wrapper', () => {
   
     // Go to story
     await page.click("text=Basic Router View Wrapper")
-    await page.locator("#basic-router-view-wrapper--default").click()
+    await page.locator('[data-item-id="basic-router-view-wrapper--default"]').click()
   })
 
   test('Basic Page Elements Load', async ({ page }) => {

@@ -8,7 +8,7 @@ test.describe('Mock Router', () => {
   
     // Go to story
     await page.click("text=Mock Router")
-    await page.locator("#mock-router--default").click()
+    await page.locator('[data-item-id="mock-router--default"]').click()
   })
   
   test('$route: Loads Mock Route Object', async ({ page }) => {    
@@ -58,9 +58,9 @@ test.describe('Mock Router', () => {
     // test programatic navigation events
     // ######################################
     // open actions panel
-    await page.locator('#tabbutton-storybook-actions-panel').click()
+    await page.getByRole('tab', { name: 'Actions', exact: true }).click()
     // get actions panel content
-    const actionsPanel = await page.locator('#panel-tab-content')
+    const actionsPanel = await page.getByRole('tabpanel')
 
     // test push event
     await story.locator('button:has-text("Push")').click()
