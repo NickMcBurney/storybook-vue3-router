@@ -36,8 +36,9 @@
   },
   "devDependencies": {
     "@playwright/test": "^1.56.1",
-    "@storybook/addon-docs": "^10.0.7",
-    "@storybook/vue3-vite": "^10.0.7",
+    "@storybook/addon-docs": "^11.0.6",
+    "@storybook/vue3": "^11.0.6",
+    "@storybook/vue3-vite": "^11.0.6",
     "@types/node": "^20.19.25",
     "@vitejs/plugin-vue": "^6.0.1",
     "concurrently": "^6.5.1",
@@ -49,14 +50,14 @@
     "rollup": "^3.29.5",
     "rollup-plugin-dts": "^5.3.1",
     "rollup-plugin-esbuild": "^5.0.0",
-    "storybook": "^10.0.7",
+    "storybook": "^11.0.6",
     "typescript": "^5.9.3",
     "vite": "^7.2.2",
     "vue": "^3.5.24",
     "zx": "^1.15.2"
   },
   "peerDependencies": {
-    "@storybook/vue3": "10.x",
+    "@storybook/vue3": "10.x || 11.x",
     "vue": "3.x",
     "vue-router": "4.x"
   },
